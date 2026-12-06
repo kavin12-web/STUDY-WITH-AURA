@@ -1,0 +1,8 @@
+{
+  "name": "STUDY WITH AURA",
+  "description": "YOUR STUDY LIFE. YOUR PROGRESS. YOUR UNIVERSE. — Local-first personal student operating system with focus timers, revision planner, brain games, 100 achievements, floating toolbox, and rank progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

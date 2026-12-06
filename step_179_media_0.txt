@@ -1,0 +1,1207 @@
+# STUDY WITH AURA — COMPLETE MASTER UPGRADE PROMPT
+## PREMIUM STUDENT OPERATING SYSTEM | COMPLETE FEATURE INTEGRATION
+
+You are a senior product designer, UX architect, and full-stack software engineer.
+
+Your task is to transform my existing STUDY BUDDY application into a complete, premium-quality student productivity platform called:
+
+# STUDY WITH AURA
+### YOUR STUDY LIFE. YOUR PROGRESS. YOUR UNIVERSE.
+
+This is a major product upgrade, not a simple visual redesign.
+
+Build a connected Student Operating System that combines:
+- Study management
+- Productivity
+- Academic planning
+- Brain training
+- Gamification
+- Achievements
+- Friends and competition
+- Student utilities
+- Personal workspace
+- Feedback and community ideas
+
+IMPORTANT: Work on the existing project. Do not unnecessarily recreate it from scratch.
+
+---
+
+# PART 1 — MOST IMPORTANT: PREMIUM DESIGN TRANSFORMATION
+
+## 1.1 Remove the childish appearance
+
+The current application feels too simple and slightly childish.
+
+Completely improve its visual identity.
+
+The result must resemble a professionally designed productivity SaaS platform, not a children's educational game.
+
+Design references:
+- Premium productivity dashboards
+- Modern academic management software
+- Elegant financial dashboards
+- Professional workspace applications
+- Minimal editorial interfaces
+
+### Colour system
+
+Primary background: Warm cream (#F7F6F0)
+
+Sidebar: Deep forest green (#193D32)
+
+Primary accent: Sage green (#789B80)
+
+Secondary accent: Muted emerald (#497B62)
+
+Cards: White and warm ivory
+
+Additional accents:
+- Soft peach
+- Muted gold
+- Dusty blue
+- Lavender
+- Muted terracotta
+
+Use colours carefully.
+
+Do not turn the entire application into a rainbow.
+
+### UI rules
+
+- Consistent spacing system
+- Premium typography
+- Clear visual hierarchy
+- Beautiful card layouts
+- Subtle borders
+- Soft natural shadows
+- Rounded but not excessively rounded components
+- Consistent icon sizing
+- Elegant charts
+- Smooth hover interactions
+- Responsive layouts
+- Professional empty states
+- Excellent readability
+
+Avoid:
+- Neon colours
+- Cyberpunk aesthetics
+- Excessive gradients
+- Cartoon characters
+- Childish illustrations
+- Huge playful headings
+- Excessive bouncing animations
+- Excessive glassmorphism
+- Overloaded dashboards
+- Too many decorative elements
+
+### 1.2 Professional colourful icon system
+
+Do not use plain monochrome icons everywhere.
+
+Create a consistent colourful icon system using professional SVG or Lucide icons.
+
+Every main module should have:
+- A distinct icon
+- A carefully selected accent colour
+- A subtle tinted background
+- Consistent icon dimensions
+- Matching visual treatment
+
+Example module colours:
+
+Dashboard — Sage green
+
+Study Space — Muted blue
+
+Focus Zone — Soft orange
+
+Tasks — Lavender
+
+Timetable — Teal
+
+Memory Lab — Muted purple
+
+Achievements — Gold
+
+Friends — Dusty rose
+
+Analytics — Blue-grey
+
+Brain Games — Muted violet
+
+Utilities — Forest green
+
+Feedback — Muted peach
+
+Use colourful icons without making the overall interface childish.
+
+### 1.3 Navigation
+
+Create a premium sidebar with collapsible navigation.
+
+Organize modules into sections:
+
+OVERVIEW
+- Aura Home
+- Command Centre
+- Daily Briefing
+
+STUDY
+- Study Space
+- Focus Zone
+- Exam Centre
+- Memory Lab
+- Timetable
+- Revision Planner
+
+PRODUCTIVITY
+- Task Manager
+- Student Toolbox
+- My Workspace
+- Student Journal
+
+GROWTH
+- Brain Games
+- Achievements
+- Aura World
+- Progress Centre
+
+COMMUNITY
+- Aura Connect
+- Friends
+- Leaderboard
+- Feedback & Ideas
+
+Add:
+- Profile section
+- Notification centre
+- Settings
+- Search
+- Collapsible sidebar
+- Mobile navigation
+
+---
+
+# PART 2 — AURA STUDENT OS: MAIN DASHBOARD
+
+Create the main dashboard as the heart of the application.
+
+It must combine all important student information in one screen.
+
+### Dashboard widgets
+
+1. Welcome message
+2. Current date and time
+3. Daily study goal
+4. Today's completed tasks
+5. Pending tasks
+6. Upcoming examinations
+7. Next revision session
+8. Focus timer shortcut
+9. Current XP and level
+10. Current competitive rank
+11. Study streak
+12. Daily brain challenge
+13. Friends leaderboard preview
+14. Weekly study statistics
+15. Recent achievements
+16. Daily motivational message
+17. Quick utility shortcuts
+18. Upcoming timetable periods
+
+Allow users to customize dashboard widgets.
+
+Add:
+- Drag and drop
+- Hide/show widgets
+- Resize supported widgets
+- Save layout preferences
+- Restore default layout
+
+Do not display fake statistics.
+
+Use real data from the application's database.
+
+### AURA DAILY BRIEFING
+
+Generate a personalized daily briefing using existing application data and local JavaScript logic.
+
+Example:
+
+"Good morning! You have 3 tasks today, one upcoming exam and a revision session pending."
+
+Include:
+- Today's priorities
+- Upcoming deadlines
+- Revision suggestions
+- Study goals
+- Focus recommendations
+- Progress from yesterday
+
+No external AI API is required.
+
+---
+
+# PART 3 — COMPLETE STUDY MANAGEMENT SYSTEM
+
+Preserve and improve all existing study modules.
+
+## 3.1 Study Space
+
+- Subject notebooks
+- Chapter organization
+- Notes editor
+- Rich text formatting
+- Highlights
+- Tags
+- Search
+- Pin notes
+- Favourite notes
+- Autosave
+- Note history
+- Import/export
+- Recycle bin
+- Quick notes
+- Notes-to-flashcards conversion
+- Notes-to-revision checklist conversion
+
+## 3.2 Exam Preparation Centre
+
+- Exam countdown
+- Exam timetable
+- Subject-wise syllabus
+- Chapter completion
+- Question bank
+- MCQ questions
+- 1-mark, 2-mark, 3-mark and 5-mark questions
+- Mock examinations
+- Timed practice
+- Results
+- Mistake review
+- Revision readiness
+- Exam preparation progress
+
+## 3.3 Memory Lab
+
+- Flashcard creation
+- Flashcard decks
+- Flip animations
+- Remember / Need Practice
+- Revision queue
+- Spaced repetition
+- Confidence tracking
+- Due revision reminders
+- Memory statistics
+
+## 3.4 Smart Revision Planner
+
+Create a dedicated revision planner.
+
+- Schedule chapter revisions
+- Track previous revision dates
+- Set revision intervals
+- Mark confidence levels
+- Identify overdue chapters
+- Suggest chapters for revision
+- Connect with the exam countdown
+- Display revision calendar
+
+## 3.5 Focus Zone
+
+- Pomodoro timer
+- Custom timer
+- Stopwatch
+- Break timer
+- Focus sessions
+- Session history
+- Daily goals
+- Focus statistics
+- Distraction notes
+- Optional ambient sounds
+
+## 3.6 Smart Task Manager
+
+- Create, edit and delete tasks
+- Priority levels
+- Due dates
+- Due times
+- Subtasks
+- Recurring tasks
+- Multiple reminders
+- Subject categories
+- Calendar view
+- Kanban view
+- My Day view
+- Search and filters
+- Task history
+- Completion tracking
+
+Add browser notifications with proper permission handling.
+
+---
+
+# PART 4 — AURA RANK SYSTEM
+
+Build an original competitive ranking system inspired by ranked gaming systems.
+
+Do not copy another game's logos, artwork or exact branding.
+
+Create eight rank tiers:
+
+1. BRONZE
+2. SILVER
+3. GOLD
+4. PLATINUM
+5. DIAMOND
+6. HEROIC
+7. MASTER
+8. GRAND MASTER
+
+Every tier must contain:
+
+- Division I
+- Division II
+- Division III
+
+This creates 24 rank divisions.
+
+### Rank interface
+
+Show:
+- Large rank emblem
+- Rank name
+- Current division
+- Current XP or rank points
+- Next rank progress
+- Promotion requirement
+- Rank history
+- Season information
+
+### Rank emblems
+
+Create original, premium-looking rank emblems.
+
+Visual directions:
+- Bronze: metallic bronze emblem
+- Silver: polished silver emblem
+- Gold: elegant gold emblem
+- Platinum: platinum and teal emblem
+- Diamond: crystal-inspired emblem
+- Heroic: distinctive red-purple emblem
+- Master: premium royal emblem
+- Grand Master: exclusive prestigious emblem
+
+Avoid cartoon-style rank artwork.
+
+### Rank progression
+
+Create configurable rank point thresholds.
+
+Do not randomly promote users.
+
+Promotion must be based on actual earned points.
+
+Create a rank calculation service shared by the whole application.
+
+---
+
+# PART 5 — XP AND LEVEL SYSTEM
+
+Create a complete XP and level system.
+
+Example XP rewards:
+
+- Complete a genuine task: +10 XP
+- Complete a focus session: +20 XP
+- Complete a revision session: +15 XP
+- Complete a daily goal: +30 XP
+- Complete a mock test: +25 XP
+- Complete a daily brain challenge: +10 XP
+
+Allow rewards to be configured.
+
+### XP requirements
+
+- Create a consistent level progression formula.
+- Show current level.
+- Show total lifetime XP.
+- Show XP required for the next level.
+- Show a progress bar.
+- Show level history.
+- Add a professional level-up animation.
+
+### Anti-abuse rules
+
+- Do not reward the same completed action repeatedly.
+- Prevent duplicate XP transactions.
+- Do not award XP merely for opening a page.
+- Add reasonable daily reward limits.
+- Maintain an XP transaction history.
+- Make XP calculations consistent across modules.
+
+Separate:
+- Lifetime XP
+- Seasonal XP
+- Competitive rank points
+
+Never confuse these values.
+
+---
+
+# PART 6 — 100 UNIQUE ACHIEVEMENT BADGES
+
+Create exactly 100 unique achievements.
+
+Organize them into 10 categories with 10 achievements each.
+
+Categories:
+
+1. Focus Achievements
+2. Consistency Achievements
+3. Task Achievements
+4. Exam Achievements
+5. Revision Achievements
+6. Brain Game Achievements
+7. Study Time Achievements
+8. Goal Achievements
+9. Learning Achievements
+10. Special Achievements
+
+Examples:
+
+Focus:
+- First Focus
+- Focus Starter
+- Deep Focus
+- Focus Explorer
+- Focus Champion
+- Focus Expert
+- Focus Master
+- Focus Legend
+- Concentration Pro
+- Aura Focus Elite
+
+Consistency:
+- First Day
+- 3-Day Streak
+- 7-Day Streak
+- 14-Day Streak
+- 30-Day Streak
+- Consistency Builder
+- Habit Keeper
+- Streak Champion
+- Discipline Master
+- Consistency Legend
+
+Create 80 additional unique achievements across the remaining eight categories.
+
+IMPORTANT:
+- Exactly 100 badges.
+- No duplicate names.
+- Every badge must have a real unlock condition.
+- Every badge must have a unique icon or emblem.
+- Every badge must show its category.
+- Show rarity: Common, Rare, Epic or Legendary.
+- Show locked and unlocked states.
+- Show unlock date.
+- Show progress toward locked badges.
+- Do not award badges without satisfying their conditions.
+
+### Trophy Room
+
+Create a premium achievement gallery.
+
+Include:
+- All 100 badges
+- Category filters
+- Rarity filters
+- Search
+- Unlocked badges
+- Locked badges
+- Completion percentage
+- Featured badges
+- Recent unlocks
+
+Allow users to select badges for their public profile.
+
+---
+
+# PART 7 — AURA BRAIN GAMES
+
+Create a separate professional Brain Games module.
+
+The games must be genuinely playable, not static illustrations.
+
+Include:
+
+1. Number Ninja — Number sequences
+2. Memory Match — Matching pairs
+3. Word Wizard — Word puzzles
+4. Pattern Master — Pattern recognition
+5. Math Sprint — Mental arithmetic
+6. Spot the Difference — Visual observation
+7. Sudoku — Number logic
+8. Word Search — Vocabulary
+9. Sequence Memory — Remember sequences
+10. Odd One Out — Classification
+11. Logic Detective — Logical reasoning
+12. Spatial Puzzle — Visual reasoning
+13. Reaction Rush — Reaction-time challenge
+14. Quick Recall — Short-term memory
+15. Chess Puzzles — Beginner-friendly chess tactics
+
+### Game functionality
+
+Every game needs:
+- Start button
+- Instructions
+- Difficulty selection
+- Game timer where appropriate
+- Score
+- Correct and incorrect answer tracking
+- Results screen
+- Play again
+- Personal best
+- Game history
+- Daily challenge
+
+### Difficulty levels
+
+- Easy
+- Medium
+- Hard
+- Expert
+
+### Brain Games dashboard
+
+Show:
+- Total games played
+- Best scores
+- Personal records
+- Accuracy
+- Daily challenge
+- Game history
+- Brain game achievements
+
+Use original puzzles and locally generated question sets.
+
+Avoid requiring an external API.
+
+Do not claim these games measure IQ or medically improve intelligence. Present them as recreational cognitive practice.
+
+---
+
+# PART 8 — AURA CONNECT: FRIENDS SYSTEM
+
+Create a real friends system.
+
+Every user should have a unique AURA UID.
+
+Example format:
+
+AURA-284731
+
+### Profile
+
+Each user profile can display:
+
+- Display name
+- Unique UID
+- Avatar
+- Current rank
+- Current level
+- Lifetime XP
+- Selected badges
+- Optional weekly study statistics
+- Short bio
+
+### Friend features
+
+- Search by UID
+- Send friend request
+- Accept request
+- Reject request
+- Cancel sent request
+- Remove friend
+- Block user
+- Report user
+- View public profile
+- Compare achievements
+- Compare levels
+- Compare ranks
+- Compare weekly study progress
+
+### Friend leaderboard
+
+Create:
+- Friends XP leaderboard
+- Friends rank leaderboard
+- Weekly study leaderboard
+- Monthly study leaderboard
+- Brain Games leaderboard
+
+Allow users to control their profile visibility.
+
+### IMPORTANT BACKEND REQUIREMENT
+
+A real cross-device friends system requires shared user accounts and a secure shared database.
+
+Inspect the existing project architecture.
+
+If a shared backend is already configured, integrate with it.
+
+If not, create a clean backend abstraction and explain the minimum configuration needed for real cross-device functionality.
+
+Do not pretend LocalStorage or IndexedDB can synchronize requests between different people.
+
+Do not create fake users or fake friend requests.
+
+If running without a backend, clearly label the feature as local demo mode and do not claim it is a real multiplayer system.
+
+Never expose passwords, private notes, private tasks or personal records.
+
+---
+
+# PART 9 — AURA SEASONS
+
+Create a seasonal progression system.
+
+- 30-day seasons
+- Seasonal XP
+- Seasonal leaderboard
+- Seasonal badges
+- Rank history
+- Season progress
+- Season-end rewards
+
+Keep lifetime XP and permanent achievements safe.
+
+Season reset must never delete personal study data or lifetime achievements.
+
+---
+
+# PART 10 — AURA WORLD MAP
+
+Create a premium virtual progression map.
+
+Users unlock different areas through genuine achievements and milestones.
+
+Example locations:
+
+- Focus Forest
+- Knowledge Valley
+- Memory Mountain
+- Logic Island
+- Achievement Palace
+- Grand Aura Summit
+
+Each location contains:
+- Unlock requirement
+- Progress
+- Related challenges
+- Achievement rewards
+
+Use a sophisticated illustrated map.
+
+Avoid cartoonish environments.
+
+This should feel like an elegant optional gamification experience, not the main application design.
+
+---
+
+# PART 11 — FLOATING AURA STUDENT TOOLBOX
+
+Create a global floating button at the bottom-right corner.
+
+Name: AURA TOOLBOX
+
+It must be available across the application.
+
+Clicking it opens a compact, premium utility panel.
+
+### Utilities
+
+1. Standard Calculator
+2. Scientific Calculator
+3. Stopwatch
+4. Countdown Timer
+5. Pomodoro Timer
+6. Quick Notes
+7. Quick Task
+8. Calendar
+9. Word Counter
+10. Character Counter
+11. Percentage Calculator
+12. Marks Calculator
+13. Attendance Calculator
+14. Unit Converter
+15. Random Subject Picker
+16. Checklist
+17. Flashcard Quick Review
+18. Exam Countdown
+19. Formula Vault
+20. Dictionary Corner
+21. Periodic Table Explorer
+22. Reading Tracker
+23. Quick Search
+
+### Toolbox functionality
+
+- Open and close
+- Minimize
+- Draggable on desktop
+- Mobile-friendly bottom sheet
+- Favourite tools
+- Recently used tools
+- Search tools
+- Customize shortcuts
+- Remember preferences
+
+Make every calculator and utility functional.
+
+---
+
+# PART 12 — MORE STUDENT PRODUCTIVITY MODULES
+
+Add these additional modules.
+
+### AURA SMART DAY PLANNER
+Organize daily tasks according to priorities, deadlines and available study periods.
+
+### AURA STUDENT JOURNAL
+Daily reflections, learning notes and achievements.
+
+### AURA DIGITAL LOCKER
+Organize PDFs, certificates, project documents and school files.
+
+### AURA PDF STUDY DESK
+A document reading and organization workspace.
+
+### AURA FORMULA VAULT
+Save, search and categorize important formulas.
+
+### AURA PROJECT MANAGER
+Break school projects into tasks and subtasks.
+
+### AURA HOMEWORK INBOX
+Collect homework from different subjects.
+
+### AURA SCHOOL BELL
+Custom period schedule and break countdown.
+
+### AURA MARKS TRACKER
+Store test marks, calculate percentages and display progress.
+
+### AURA READING TRACKER
+Track books, pages, reading time and reading goals.
+
+### AURA EXPENSE TRACKER
+Optional simple personal pocket-money tracker.
+
+### AURA KNOWLEDGE GALAXY
+Create visual connections between subjects, chapters and concepts.
+
+### AURA WEAK TOPIC FINDER
+Identify topics where the user's recorded quiz performance is consistently low.
+
+### AURA STUDY ROOMS
+If a shared backend is configured, allow friends to join shared study sessions.
+
+### AURA FRIEND DUELS
+Challenge friends to the same brain-game puzzle.
+
+### AURA GROUP PROJECT SPACE
+Organize collaborative school projects when a secure shared backend is available.
+
+---
+
+# PART 13 — FEEDBACK & IDEAS CENTRE
+
+Create a dedicated page named:
+
+FEEDBACK & IDEAS
+
+It should feel professional and easy to use.
+
+### Main sections
+
+1. Share Feedback
+2. Suggest a Feature
+3. Report a Bug
+4. Rate the App
+5. Request an Improvement
+6. View What's New
+7. Feature Roadmap
+
+### Google Forms integration
+
+Add a prominent button:
+
+SHARE YOUR FEEDBACK
+
+When clicked, open a configurable Google Forms URL in a new browser tab.
+
+Create a clearly named configuration setting:
+
+GOOGLE_FEEDBACK_FORM_URL
+
+Do not invent a Google Forms URL.
+
+If no URL has been configured, show a setup message explaining that the developer must paste their actual Google Form link.
+
+### Google Form question plan
+
+Include these questions in the developer setup instructions:
+
+1. How would you rate STUDY WITH AURA? — Linear scale 1–5
+2. Which class are you studying in? — Dropdown
+3. Which feature do you use most? — Multiple choice
+4. Is the application easy to use? — Multiple choice
+5. Which section needs improvement? — Checkboxes
+6. Which new features would you like? — Checkboxes
+7. What feature is missing from the application? — Paragraph
+8. Have you experienced any bugs? — Yes/No
+9. If yes, describe the issue. — Paragraph
+10. What do you dislike about the application? — Paragraph
+11. What is your favourite feature? — Paragraph
+12. Would you recommend this application to friends? — Linear scale 1–5
+13. Any additional suggestions? — Paragraph
+
+Suggested choices for new features:
+- More brain games
+- More student utilities
+- Better study planner
+- More badges
+- Friends system
+- Better notes editor
+- More notification styles
+- More themes
+- Study rooms
+- Other
+
+Do not unnecessarily collect phone numbers, home addresses or sensitive information.
+
+### Private developer feedback dashboard
+
+Create a developer-only dashboard design for:
+- Total feedback
+- Average rating
+- Most requested features
+- Reported bugs
+- Recent suggestions
+- Planned features
+- Features in progress
+- Completed requests
+
+Do not pretend Google Forms responses are automatically available inside the application.
+
+Use Google Forms and its linked Google Sheets as the initial feedback collection workflow unless a legitimate integration is configured.
+
+### AURA IDEA BOARD
+
+Allow students to suggest and vote for new features.
+
+Feature statuses:
+- Suggested
+- Under Review
+- Planned
+- In Development
+- Released
+
+A real shared voting system requires a shared backend. Do not simulate public votes using local-only data.
+
+---
+
+# PART 14 — AURA NOTIFICATION SYSTEM
+
+Create a complete notification centre.
+
+### Notification preferences
+
+- English
+- Tanglish
+
+Notification styles:
+- Normal
+- Fun Dialogue
+- Motivational
+
+### Original notification dialogues
+
+English examples:
+- Your focus era starts now!
+- Your future self is counting on you.
+- One small task. One big step.
+- Your goals called. Time to make progress.
+- Main character moment: Study mode ON!
+
+Tanglish examples:
+- Brooo, focus mode ON pannalaama?
+- Inniku un comeback day!
+- Pending task unna wait pannitu irukku!
+- Semma progress! Continue pannidu!
+- Un future self unakku thanks sollum!
+
+Create a large original dialogue collection.
+
+Use appropriate messages for:
+- Tasks
+- Exams
+- Revision
+- Focus sessions
+- Achievements
+- Daily goals
+- Brain games
+
+### Browser notifications
+
+- Use the Notification API.
+- Ask permission only after the user clicks Enable Notifications.
+- Respect denied permission.
+- Provide Chrome settings guidance when permission is denied.
+- Provide an in-app notification fallback.
+- Avoid duplicate reminders.
+- Save user preferences.
+- Never promise notifications will work when the browser is fully closed unless reliable background notification infrastructure is actually implemented.
+
+---
+
+# PART 15 — AURA PERSONALIZATION STUDIO
+
+Allow students to customize:
+
+- Theme
+- Accent colour
+- Dashboard layout
+- Favourite utilities
+- Sidebar appearance
+- Profile avatar
+- Notification language
+- Notification style
+- Widget visibility
+- Compact or comfortable spacing
+
+Theme options:
+- Aura Sage
+- Forest Classic
+- Warm Ivory
+- Lavender Mist
+- Ocean Calm
+- Sunset Sand
+
+All themes must preserve readability and the premium design language.
+
+---
+
+# PART 16 — AURA QUICK LAUNCHER
+
+Add a global command palette.
+
+Keyboard shortcut: CTRL + K
+
+Allow users to:
+- Navigate to pages
+- Search notes
+- Search tasks
+- Open utilities
+- Start focus timer
+- Add quick task
+- Open calendar
+- Search subjects
+- Open settings
+
+Use keyboard navigation and accessible controls.
+
+---
+
+# PART 17 — AURA CHANGELOG AND ROADMAP
+
+Create:
+- What's New page
+- Latest updates
+- Version history
+- New feature announcements
+- Bug fixes
+- Upcoming features
+- Feature roadmap
+
+Use real release information.
+
+Do not display fake release dates or invented completed features.
+
+---
+
+# PART 18 — DATABASE AND ARCHITECTURE
+
+Inspect the current application architecture before making changes.
+
+Preserve existing working data.
+
+Use the existing database wherever possible.
+
+If the application uses IndexedDB, extend its schema carefully.
+
+Suggested data entities:
+
+- User profile
+- Subjects
+- Chapters
+- Notes
+- Tasks
+- Subtasks
+- Exams
+- Questions
+- Mock tests
+- Flashcards
+- Revision records
+- Timetable
+- Focus sessions
+- Brain games
+- Brain game scores
+- XP transactions
+- Levels
+- Rank history
+- Achievements
+- Unlocked badges
+- Seasons
+- Friends
+- Friend requests
+- Notifications
+- Feedback configuration
+- User preferences
+- Workspace widgets
+- Journal entries
+- Reading records
+- Documents
+- Formula records
+
+Use proper IDs, timestamps and relationships.
+
+Use database transactions where needed.
+
+Prevent duplicate XP and badge awards.
+
+Add data validation.
+
+Create import/export and backup options.
+
+Do not silently delete existing records during migrations.
+
+### Backend and synchronization
+
+Local-only modules should continue working without paid APIs.
+
+Cross-device accounts, friends, shared rooms, shared leaderboards and public voting require a secure shared backend.
+
+Do not claim that local storage supports real cross-device communication.
+
+If a backend is not configured:
+- Build integration-ready service interfaces.
+- Keep local features functional.
+- Clearly identify unavailable multiplayer functionality.
+- Provide setup instructions.
+- Never fabricate real users or online activity.
+
+No AI API keys are required for the described core features.
+
+---
+
+# PART 19 — PERFORMANCE, ACCESSIBILITY AND QUALITY
+
+Requirements:
+
+- Responsive desktop layout
+- Responsive tablet layout
+- Responsive mobile layout
+- Fast navigation
+- Lazy-load large modules
+- Avoid unnecessary dependencies
+- Accessible colour contrast
+- Keyboard navigation
+- Form validation
+- Error states
+- Loading states
+- Empty states
+- Confirmation before destructive actions
+- Proper date and time handling
+- Consistent reusable components
+
+No broken buttons.
+
+No decorative buttons that do nothing.
+
+No fake data presented as real data.
+
+No duplicate pages.
+
+No duplicate feature implementations.
+
+No unnecessary external services.
+
+---
+
+# PART 20 — DEVELOPMENT AND TESTING PLAN
+
+Do not simply create a beautiful frontend mockup.
+
+Every implemented feature must work.
+
+Test:
+
+1. Existing notes and tasks still work.
+2. XP is awarded correctly.
+3. Duplicate XP is prevented.
+4. Levels calculate correctly.
+5. Rank divisions calculate correctly.
+6. All 100 badges exist and have valid unlock conditions.
+7. Brain games are playable.
+8. Game scores are saved.
+9. Utilities calculate correctly.
+10. Floating toolbox works on every page.
+11. Google Forms button opens the configured URL.
+12. English and Tanglish notifications work.
+13. Notification permissions are handled correctly.
+14. Friend requests work when a shared backend is configured.
+15. Privacy settings are respected.
+16. Dashboard widgets can be customized.
+17. Data survives page refresh.
+18. Existing application data remains safe.
+19. Desktop and mobile navigation work.
+20. No important button is non-functional.
+
+Prioritize a reliable implementation over decorative complexity.
+
+If the entire scope cannot be completed in one generation:
+- Build the shared foundation first.
+- Complete modules systematically.
+- Maintain the existing architecture.
+- Never replace working modules with placeholders.
+- Clearly list anything not yet implemented.
+
+---
+
+# FINAL PRODUCT VISION
+
+STUDY WITH AURA must feel like a sophisticated, modern Student Operating System.
+
+It combines:
+
+STUDY + PRODUCTIVITY + BRAIN GAMES + ACHIEVEMENTS + RANKING + FRIENDS + UTILITIES + PERSONALIZATION + COMMUNITY.
+
+The main dashboard must remain clean, elegant and professional.
+
+Gaming visuals must be restricted to gaming-related areas.
+
+Academic and productivity pages must remain minimal and distraction-free.
+
+The application should be useful every day, easy to navigate, visually memorable and genuinely functional.
+
+# FINAL BRAND IDENTITY
+
+STUDY WITH AURA
+
+YOUR STUDY LIFE. YOUR PROGRESS. YOUR UNIVERSE.
+
+Made with care by Kavin.
+
+Now inspect the existing project and implement this upgrade carefully without breaking existing functionality.

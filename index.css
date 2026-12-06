@@ -1,0 +1,277 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #F7F6F0;
+  --bg-card: #FFFFFF;
+  --bg-card-ivory: #FCFBF7;
+  --bg-card-muted: #EFECE3;
+  --bg-sidebar: #193D32;
+  --bg-sidebar-active: #275849;
+  --bg-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --text-sidebar: #F7F6F0;
+  --text-sidebar-muted: #A9C4B1;
+  --accent-primary: #193D32;
+  --accent-secondary: #497B62;
+  --accent-sage: #789B80;
+  --accent-light-sage: #E6EFE7;
+  --accent-peach: #F6E4D6;
+  --accent-yellow: #F4E9C9;
+  --accent-blue: #DFEAF2;
+  --accent-lavender: #EAE5F3;
+  --accent-terracotta: #C2745D;
+  --text-primary: #202822;
+  --text-secondary: #68736A;
+  --border-subtle: #E6E3D8;
+  --font-display: 'Plus Jakarta Sans', 'Manrope', system-ui, sans-serif;
+  --font-body: 'Manrope', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* 1. Aura Sage (Default) + legacy sage-garden */
+[data-theme="aura-sage"],
+[data-theme="sage-garden"] {
+  --bg-canvas: #F7F6F0;
+  --bg-card: #FFFFFF;
+  --bg-card-ivory: #FCFBF7;
+  --bg-card-muted: #EFECE3;
+  --bg-sidebar: #193D32;
+  --bg-sidebar-active: #275849;
+  --text-sidebar: #F7F6F0;
+  --text-sidebar-muted: #A9C4B1;
+  --accent-primary: #193D32;
+  --accent-secondary: #497B62;
+  --accent-sage: #789B80;
+  --accent-light-sage: #E6EFE7;
+  --accent-peach: #F6E4D6;
+  --accent-yellow: #F4E9C9;
+  --text-primary: #202822;
+  --text-secondary: #68736A;
+  --border-subtle: #E6E3D8;
+}
+
+/* 2. Forest Classic */
+[data-theme="forest-classic"] {
+  --bg-canvas: #EFF3EE;
+  --bg-card: #FAFDF9;
+  --bg-card-ivory: #F5F9F4;
+  --bg-card-muted: #E2EBE0;
+  --bg-sidebar: #112C22;
+  --bg-sidebar-active: #1E4B3A;
+  --text-sidebar: #EFF3EE;
+  --text-sidebar-muted: #9AC0A1;
+  --accent-primary: #15392C;
+  --accent-secondary: #2B654E;
+  --accent-sage: #789B80;
+  --accent-light-sage: #DDECE0;
+  --accent-peach: #F4E0CF;
+  --accent-yellow: #EFE7C4;
+  --text-primary: #1A241E;
+  --text-secondary: #5B6A5F;
+  --border-subtle: #D8E2D6;
+}
+
+/* 3. Warm Ivory + legacy warm-cream & minimal-light */
+[data-theme="warm-ivory"],
+[data-theme="warm-cream"],
+[data-theme="minimal-light"] {
+  --bg-canvas: #FAF7F0;
+  --bg-card: #FFFFFF;
+  --bg-card-ivory: #FDFBF6;
+  --bg-card-muted: #F1ECE1;
+  --bg-sidebar: #322A22;
+  --bg-sidebar-active: #4C3F33;
+  --text-sidebar: #FAF7F0;
+  --text-sidebar-muted: #D8C4AC;
+  --accent-primary: #4C3F33;
+  --accent-secondary: #6E5845;
+  --accent-sage: #9E8A74;
+  --accent-light-sage: #F2EBE0;
+  --accent-peach: #FCE4D2;
+  --accent-yellow: #F9ECC8;
+  --text-primary: #27211B;
+  --text-secondary: #70655A;
+  --border-subtle: #E8E1D3;
+}
+
+/* 4. Lavender Mist + legacy soft-lavender */
+[data-theme="lavender-mist"],
+[data-theme="soft-lavender"] {
+  --bg-canvas: #F4F2F8;
+  --bg-card: #FFFFFF;
+  --bg-card-ivory: #FAF9FD;
+  --bg-card-muted: #EAE6F2;
+  --bg-sidebar: #2D2642;
+  --bg-sidebar-active: #453B63;
+  --text-sidebar: #F4F2F8;
+  --text-sidebar-muted: #C2B7E0;
+  --accent-primary: #3A3157;
+  --accent-secondary: #594D82;
+  --accent-sage: #9D90C4;
+  --accent-light-sage: #EAE5F5;
+  --accent-peach: #F7E1DC;
+  --accent-yellow: #F5EBCF;
+  --text-primary: #231F2E;
+  --text-secondary: #6A637A;
+  --border-subtle: #E2DCEB;
+}
+
+/* 5. Ocean Calm + legacy ocean-breeze */
+[data-theme="ocean-calm"],
+[data-theme="ocean-breeze"] {
+  --bg-canvas: #EFF4F6;
+  --bg-card: #FFFFFF;
+  --bg-card-ivory: #F8FCFD;
+  --bg-card-muted: #E2ECEF;
+  --bg-sidebar: #163340;
+  --bg-sidebar-active: #234E61;
+  --text-sidebar: #EFF4F6;
+  --text-sidebar-muted: #9DC4D1;
+  --accent-primary: #1B4659;
+  --accent-secondary: #2F6C84;
+  --accent-sage: #7BAEB9;
+  --accent-light-sage: #DFEEF2;
+  --accent-peach: #F8E3D4;
+  --accent-yellow: #F3ECCB;
+  --text-primary: #1A282E;
+  --text-secondary: #5C6E76;
+  --border-subtle: #D6E1E5;
+}
+
+/* 6. Sunset Sand */
+[data-theme="sunset-sand"] {
+  --bg-canvas: #F9F3EC;
+  --bg-card: #FFFFFF;
+  --bg-card-ivory: #FDF9F4;
+  --bg-card-muted: #EFE5D8;
+  --bg-sidebar: #3D2824;
+  --bg-sidebar-active: #5A3A34;
+  --text-sidebar: #F9F3EC;
+  --text-sidebar-muted: #DFBBAE;
+  --accent-primary: #5A3A34;
+  --accent-secondary: #9D5A47;
+  --accent-sage: #C48B76;
+  --accent-light-sage: #F4E6DF;
+  --accent-peach: #F9DFCE;
+  --accent-yellow: #F6E9C8;
+  --text-primary: #2B201E;
+  --text-secondary: #75625D;
+  --border-subtle: #E9DBD0;
+}
+
+/* Optional Deep Night Forest */
+[data-theme="dark-forest"] {
+  --bg-canvas: #121D17;
+  --bg-card: #192820;
+  --bg-card-ivory: #1D2D24;
+  --bg-card-muted: #213429;
+  --bg-sidebar: #0B140F;
+  --bg-sidebar-active: #1D3A2B;
+  --text-sidebar: #EBF2EC;
+  --text-sidebar-muted: #8EB396;
+  --accent-primary: #7DB88D;
+  --accent-secondary: #59966B;
+  --accent-sage: #8BBF97;
+  --accent-light-sage: #21382A;
+  --accent-peach: #3A2C24;
+  --accent-yellow: #363120;
+  --text-primary: #ECF2EC;
+  --text-secondary: #A1B0A4;
+  --border-subtle: #283C30;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-body);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+[data-density="compact"] main .space-y-6 {
+  gap: 1rem;
+}
+[data-density="compact"] .aura-card-pad {
+  padding: 0.9rem 1rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.aura-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(25, 61, 50, 0.04);
+}
+
+/* 3D Flashcard flip helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Rich text editor content */
+.study-editor-content h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.35rem;
+}
+.study-editor-content h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0.6rem 0 0.3rem;
+}
+.study-editor-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin: 0.4rem 0;
+}
+.study-editor-content ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin: 0.4rem 0;
+}
+.study-editor-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+.study-editor-content td, .study-editor-content th {
+  border: 1px solid var(--border-subtle);
+  padding: 0.35rem 0.5rem;
+}
+
+@media print {
+  aside, header, .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}
